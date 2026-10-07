@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated at runtime
+checkpoints/
+outputs/
+logs/
+training_data/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
